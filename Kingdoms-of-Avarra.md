@@ -1,40 +1,56 @@
 # Kingdoms of Avarra
 
-Long before Avarra was united under the authority of the Crowned Custodian, the continent was divided among seven independent kingdoms.
+The seven kingdoms of modern Avarra developed from independent peoples, territories, and political traditions that predate the authority of the [Crowned Custodian](Crowned-Custodian).
 
-Each developed its own culture, traditions, economy, political structure, and relationship with mana. Although the kingdoms now exist within a shared political order, centuries of independence continue to shape their identities and their relationships with one another.
+Each developed its own culture, traditions, economy, political structures, and relationship with [mana](Mana-and-the-Source). Although the kingdoms now participate in a shared political order, their histories continue to shape their identities, rivalries, alliances, and understanding of Avarra's past.
 
-## Stonewake
-**Capital:** Erdane
+The kingdoms are not merely administrative regions of modern Avarra. Each retains its own political identity, interests, and traditions, and the balance between their independence and the authority of the Crowned Custodian remains central to Avarran politics.
 
-A mountainous kingdom renowned for mining, metallurgy, and craftsmanship.
+## [Stonewake](Stonewake)
 
-## Asterwyn
-**Capital:** Veymere
+**Capital:** [Erdane](Erdane)
 
-A secluded, scholarly kingdom known for the formal study of mana and home to Vaelguard and the Academy of Attunement.
+A mountainous kingdom renowned for mining, metallurgy, and craftsmanship. Stonewake's traditions emphasize mastery, endurance, and restraint, shaped by generations of mining, engineering, craftsmanship, and life among Avarra's mountains.
 
-## Caer Veyra
-**Capital:** None
+## [Asterwyn](Asterwyn)
+
+**Capital:** [Veymere](Veymere)
+
+A secluded, scholarly kingdom known for the formal study of mana and home to [Vaelguard](Vaelguard) and the [Academy of Attunement](Academy-of-Attunement).
+
+## [Caer Veyra](Caer-Veyra)
+
+**Capital:** No permanent capital
 
 A medicinal and spiritual culture with strong nomadic traditions, whose communities move with the seasons and the natural resources upon which they depend.
 
-## Tervain
-**Capital:** Brenwick
+## [Tervain](Tervain)
 
-A broad kingdom of fertile plains responsible for a significant portion of Avarra's agriculture and livestock production.
+**Capital:** [Brenwick](Brenwick)
 
-## Ardelune
-**Capital:** Ismere
+A broad kingdom of fertile plains whose farms and livestock contribute a significant portion of Avarra's food supply.
 
-A coastal kingdom renowned for its artists, architects, textile makers, and other skilled artisans.
+## [Ardelune](Ardelune)
 
-## Veyrath
-**Capital:** Kharad
+**Capital:** [Ismere](Ismere)
 
-A desert kingdom with a long martial tradition and a culture shaped by warfare, survival, and military discipline.
+A coastal kingdom renowned for its artists, architects, textile makers, performers, and other skilled artisans.
 
-## Valdyr
-**Capital:** Iskeld
+## [Veyrath](Veyrath)
 
-An isolated northern kingdom known for its historians, archaeologists, and exploration of the past.
+**Capital:** [Kharad](Kharad)
+
+A desert kingdom with a long martial tradition shaped by warfare, survival, strategy, and military discipline.
+
+## [Valdyr](Valdyr)
+
+**Capital:** [Iskeld](Iskeld)
+
+An isolated northern kingdom known for its historians, archaeologists, and exploration of the past, particularly through the physical evidence left behind by those who came before.
+
+## Related Pages
+
+- [Avarra](Avarra)
+- [Orravell](Orravell)
+- [Mana and the Source](Mana-and-the-Source)
+- [History of Avarra](History-of-Avarra)

@@ -6,63 +6,67 @@
 
 ## About Avarra
 
-Avarra is a continent divided among seven historic kingdoms and the central territory of Orravell.
+[Avarra](Avarra) is a continent composed of [seven historic kingdoms](Kingdoms-of-Avarra) and the central territory of [Orravell](Orravell).
 
-For generations, an uneasy political order has bound the Seven Kingdoms together around the stewardship of the Source—a mysterious and extraordinarily powerful concentration of mana discovered beneath Orravell.
+For generations, an uneasy political order has bound the kingdoms together around stewardship of [the Source](Mana-and-the-Source)—the name given to the presumed origin of an extraordinary concentration of [mana](Mana-and-the-Source) beneath Orravell.
 
-The discovery of the Source changed Avarra. It reshaped relationships between kingdoms, transformed the study of mana, and eventually led to the creation of a shared political order under the Crowned Custodian: a ruler entrusted not simply with governing, but with protecting the Source from those who might misuse it.
+The discovery of the Buried City beneath Orravell revealed an extraordinary concentration of mana unlike anything previously known in Avarra.
+
+During its early exploration, an event now known as [the Shift](History-of-Avarra#the-shift) transformed the continent. Mountains moved. Valdyr fractured. Within only a few years, changing climates contributed to crop failures, famine, displacement, and death.
+
+The struggle over who could safely control access to the phenomenon beneath Dunvael eventually led to the creation of a shared political order under the [Crowned Custodian](Crowned-Custodian): a ruler entrusted not simply with governing, but with protecting access to a power that no kingdom could safely control alone.
 
 Now, the death of the most recent Crowned Custodian has placed that order in jeopardy.
 
-Old grievances have resurfaced. The kingdoms disagree over who should control the Source, how its power should be used, and whether the political system created to protect it should continue at all.
+Old grievances have resurfaced. The kingdoms disagree over who should control access to the Buried City, how the power associated with the Source should be studied or used, and whether the political system created to contain that danger should continue in its current form.
 
-Every kingdom remembers the history differently.
+**Every kingdom remembers the history differently.**
 
-And every kingdom has something to lose.
+**And every kingdom has something to lose.**
 
 ## Explore Avarra
 
-### The Seven Kingdoms
+### [Avarra](Avarra)
 
-Avarra's seven historic kingdoms developed independently before the political order that binds them today. Each maintains its own culture, traditions, economy, relationship with mana, and understanding of Avarra's history.
+Explore the continent, its geography, political structure, and the lands that shaped its cultures and history.
 
-- **Stonewake** — A mountainous kingdom renowned for mining, metallurgy, and craftsmanship. Capital: **Erdane**.
-- **Asterwyn** — A secluded center of mana scholarship and formal magical study. Capital: **Veymere**.
-- **Caer Veyra** — A medicinal and spiritual culture whose people maintain strong nomadic traditions and no permanent capital.
-- **Tervain** — A vast agricultural region of plains, farms, and livestock that produces much of Avarra's food. Capital: **Brenwick**.
-- **Ardelune** — A coastal kingdom renowned for art, architecture, textiles, and craftsmanship. Capital: **Ismere**.
-- **Veyrath** — A desert kingdom shaped by a long tradition of warfare and military discipline. Capital: **Kharad**.
-- **Valdyr** — An isolated northern kingdom devoted to history, archaeology, and the preservation and discovery of the past. Capital: **Iskeld**.
+### [Kingdoms of Avarra](Kingdoms-of-Avarra)
 
-### Orravell
+Explore Avarra's seven historic kingdoms:
 
-Orravell lies outside the Seven Kingdoms and serves as the political center of modern Avarra.
+- [Stonewake](Stonewake) — A mountainous kingdom renowned for mining, metallurgy, and craftsmanship.
+- [Asterwyn](Asterwyn) — A secluded scholarly kingdom and center of formal mana study.
+- [Caer Veyra](Caer-Veyra) — A medicinal and spiritual culture shaped by nomadic traditions.
+- [Tervain](Tervain) — A vast agricultural kingdom of fertile plains, farms, and livestock.
+- [Ardelune](Ardelune) — A coastal kingdom renowned for art, architecture, textiles, and skilled artisans.
+- [Veyrath](Veyrath) — A desert kingdom shaped by warfare, survival, and military discipline.
+- [Valdyr](Valdyr) — An isolated northern kingdom devoted to history, archaeology, and exploration.
 
-Its capital, **Dunvael**, stands above the ancient underground ruins where the Source was first discovered. It is also the seat of the Crowned Custodian.
+### [Orravell](Orravell)
 
-### Mana and the Source
+Learn about Avarra's central territory, the capital of [Dunvael](Dunvael), the [Buried City](Orravell#the-buried-city) beneath it, and the political order established around stewardship of the Source.
 
-Mana is a naturally occurring force found throughout Avarra. Although all people possess the potential to attune themselves to it, cultures across the continent disagree sharply about how—and whether—it should be used.
+### [Mana and the Source](Mana-and-the-Source)
 
-At the center of those disagreements is the Source.
+Explore what the people of Avarra understand—and disagree about—regarding mana, attunement, and the Source.
 
-Even its name is a matter of perspective.
-
-To most of Avarra, it is simply **the Source**.
-
-To the miners of Stonewake, it is **the Vein**.
-
-In the traditions of Ardelune, it is **the Undersong**.
-
-Other names, interpretations, and beliefs have persisted throughout Avarran history.
+Across Avarra, the Source is understood through different histories and traditions. To the miners of Stonewake, it is **the Vein**. In the traditions of Ardelune, it is **the Undersong**. Other names and interpretations have persisted throughout Avarran history.
 
 What the Source truly is remains uncertain.
+
+### [History of Avarra](History-of-Avarra)
+
+Explore the events that transformed independent kingdoms into the political order of modern Avarra, from the discovery of the Buried City and the catastrophic Shift to the creation and evolution of the Custodianship.
+
+### [Crowned Custodian](Crowned-Custodian)
+
+Learn how an office created to administer Orravell and protect access to the Buried City gradually became Avarra's hereditary central authority—and why the death of its most recent holder has placed that system under renewed scrutiny.
 
 ## About the Game
 
 Avarra is the setting of a persistent single-player fantasy tabletop RPG currently in development.
 
-Players create their own character and enter a continent facing a growing political crisis. Their origin, relationships, alliances, discoveries, decisions, successes, failures, and chance can influence how the campaign develops and how the people of Avarra respond.
+Players create their own character and enter a continent facing a growing political crisis. Origin, relationships, alliances, discoveries, decisions, successes, failures, and chance can influence how the campaign develops and how the people of Avarra respond.
 
 The game is built around a simple principle:
 
@@ -74,8 +78,6 @@ There is no single path through Avarra—and there may be no single answer to wh
 
 ## About This Wiki
 
-This Wiki contains public, spoiler-conscious information about Avarra and the game currently being developed around it.
+This wiki contains public, spoiler-conscious information about Avarra and the game currently being developed around it.
 
-It serves as a reference for the setting, its people, its history, and its rules as development progresses.
-
-Some mysteries, character motivations, narrative branches, and other information are intentionally excluded.
+It serves as a reference for the setting, its people, its history, and its rules as development progresses. Some mysteries, character motivations, narrative branches, and other information are intentionally excluded.

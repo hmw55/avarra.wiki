@@ -76,6 +76,10 @@ Actions can change relationships, spread information, create enemies, build alli
 
 There is no single path through Avarra—and there may be no single answer to what saving it means.
 
+## The Game 
+
+- [Character Creation](Character-Creation) — Kingdom of origin, classes, skills, and character development
+
 ## About This Wiki
 
 This wiki contains public, spoiler-conscious information about Avarra and the game currently being developed around it.

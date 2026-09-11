@@ -22,6 +22,12 @@ The ability to consciously interact with mana is known as **attunement**.
 
 Anyone can theoretically learn to attune to mana, but doing so is considerably easier for some people than others. Cognitive ability, natural aptitude, training, and existing knowledge all influence how quickly and effectively someone learns to manipulate it.
 
+Knowledge and magical ability therefore remain distinct. A practitioner may
+possess considerable magical power while lacking the specialized knowledge
+necessary to use that power safely or effectively. Greater attunement does
+not substitute for understanding the material, body, environment, or process
+being manipulated.
+
 Knowledge of what is being manipulated is particularly important.
 
 A miner who has spent a lifetime working with stone may find earth-based magic easier to understand than someone encountering the same techniques for the first time. Farmers may develop an intuitive understanding of soil and plant manipulation, while experienced medicinal healers are better prepared to learn magic involving the human body.

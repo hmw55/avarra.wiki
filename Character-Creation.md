@@ -50,8 +50,17 @@ selected.
 ### Origin Starting Values
 
 | Character Value | Stonewake | Asterwyn | Caer Veyra | Tervain | Ardelune | Veyrath | Valdyr | Orravell |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
+|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | |
+| **ATTRIBUTES** | | | | | | | | |
+| Strength | 27 | — | — | — | — | — | — | — |
+| Endurance | 33 | — | — | — | — | — | — | — |
+| Agility | 22 | — | — | — | — | — | — | — |
+| Dexterity | 24 | — | — | — | — | — | — | — |
+| Intelligence | 20 | — | — | — | — | — | — | — |
+| Wisdom | 22 | — | — | — | — | — | — | — |
+| Perception | 25 | — | — | — | — | — | — | — |
+| Charisma | 14 | — | — | — | — | — | — | — |
 | **COMBAT** | | | | | | | | |
 | Melee | 11 | — | — | — | — | — | — | — |
 | Ranged | 8 | — | — | — | — | — | — | — |

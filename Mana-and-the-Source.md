@@ -41,18 +41,46 @@ These practices do not create magic themselves. Rather, they are methods through
 Basic uses of mana are relatively common throughout Avarra. Creating a small light, warming one's hands, moving a small object, or performing simple elemental manipulation may be within the ability of an ordinarily trained person.
 
 More significant applications require considerably greater knowledge and practice. Advanced healing, large-scale elemental manipulation, influencing another person's mind, and other complex uses of mana may require years of specialized study.
-
 ## Limits and Strain
 
-Under ordinary conditions, mana manipulates or accelerates what already exists rather than creating matter from nothing.
+Under ordinary conditions, mana manipulates or accelerates existing matter
+and energy rather than creating stable matter from nothing.
 
-The difficulty of doing so increases with the complexity and scale of the desired effect.
+Elemental magic follows this limitation in different ways depending on what
+is being manipulated.
 
-Minor uses may produce little noticeable strain in a practiced individual. More demanding magic can cause significant mental and physical exhaustion.
+Earth practitioners manipulate existing stone, soil, minerals, and related
+materials. Water practitioners require an existing source of water, whether
+drawn from the surrounding environment or carried with them. Skilled water
+practitioners may alter the movement, pressure, shape, or physical state of
+that water, including freezing it into ice.
 
-Attempting magic far beyond an individual's abilities can overwhelm the body and mind. In most cases, this results in loss of consciousness. Particularly extreme attempts can cause lasting or irreversible injury.
+Air practitioners manipulate the atmosphere already surrounding them.
 
-The known limits of magic are not necessarily absolute. Unusually high concentrations of mana have allowed practitioners to produce effects far beyond what they would ordinarily be capable of achieving.
+Fire practitioners differ in that mana can be used to generate and direct
+heat. This allows a sufficiently skilled practitioner to ignite combustible
+material or produce directed bursts of flame without requiring an existing
+fire. The practitioner is generating heat rather than creating permanent
+matter.
+
+The availability of appropriate material can therefore significantly affect
+what a practitioner is capable of accomplishing. An earth practitioner
+surrounded by stone or a water practitioner beside a river has access to
+resources that the same practitioner may lack in another environment.
+
+The difficulty of magic increases with the complexity and scale of the
+desired effect.
+
+Minor uses may produce little noticeable strain in a practiced individual.
+More demanding magic can cause significant mental and physical exhaustion.
+
+Attempting magic far beyond an individual's abilities can overwhelm the body
+and mind. In most cases, this results in loss of consciousness. Particularly
+extreme attempts can cause lasting or irreversible injury.
+
+The known limits of magic are not necessarily absolute. Unusually high
+concentrations of mana have allowed practitioners to produce effects far
+beyond what they would ordinarily be capable of achieving.
 
 The most extreme known example of this phenomenon occurs beneath Orravell.
 

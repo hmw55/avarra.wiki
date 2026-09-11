@@ -30,7 +30,7 @@
 - [Skills](Skills)
 - [Attributes](Attributes)
 - [Cultural Familiarity](Cultural-Familiarity)
-- Classes
+- [Classes](Classes)
 - Progression
 - NPCs & Relationships
 - Quests & Choices

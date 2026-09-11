@@ -27,7 +27,9 @@
 ## Game Systems
 
 - [Character Creation](Character-Creation)
-- Skills
+- [Skills](Skills)
+- [Attributes](Attributes)
+- [Cultural Familiarity](Cultural Familiarity)
 - Classes
 - Progression
 - NPCs & Relationships
